@@ -1,14 +1,23 @@
-# Bzzzt · R36S y R36S Max
+<h1 align="center">Bzzzt</h1>
+<p align="center"><strong>Port por Dani · R36S y R36S Max</strong><br>PC · R2 · FPS pendientes</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/bzzzt-r36s/releases/tag/r36s-2026-12-28"><img src="portada.webp" width="620" alt="Dani · Bzzzt! · R36S Port"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/bzzzt-r36s/releases/download/r36s-2026-12-28/bzzzt-r36s.zip"><img src="https://img.shields.io/badge/Descargar_port-ZIP-c81f35?style=for-the-badge" alt="Descargar port en ZIP"></a>
+  <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Ports_by_Dani-Catálogo-24292f?style=for-the-badge" alt="Catálogo de Ports by Dani"></a>
+</p>
+<p align="center"><a href="#instalación">Instalación</a> · <a href="#controles">Controles</a> · <a href="#ayuda">Ayuda</a> · <a href="https://github.com/Riosporteador124/bzzzt-r36s/releases/tag/r36s-2026-12-28">Ver release</a></p>
 
-![Dani · Bzzzt! · R36S Port](portada.webp)
+**Sistemas compatibles según Dani** · dArkOSClone · ArkOSClone · dArkOSRE · dArkOSEN · DavOS
 
-**[Descargar bzzzt-r36s.zip · R2 · 150,6 MiB](https://github.com/Riosporteador124/bzzzt-r36s/releases/download/r36s-2026-12-28/bzzzt-r36s.zip)** · [SHA-256](SHA256SUMS.txt) · [Lanzamientos](https://github.com/Riosporteador124/bzzzt-r36s/releases)
+ZIP · 150,6 MiB · [SHA-256](SHA256SUMS.txt)
 
-**[Comprar Bzzzt en Steam](https://store.steampowered.com/app/1293170/)** · Necesitas los archivos de tu propia copia de Windows. Comprueba la versión antes de instalar. El adaptador se distribuye sin el juego comercial.
+**[Comprar Bzzzt en Steam](https://store.steampowered.com/app/1293170/)** · Necesitas los archivos de tu propia copia de Windows. Comprueba la versión antes de instalar. El port se distribuye sin el juego comercial.
 
 > **Guarda los originales fuera de `gamedata/` y respalda tus partidas.** Tanto en Windows como en consola, el preparador elimina las copias utilizadas después de verificar la instalación. Si falla o se cancela, conserva los archivos para reanudar. Consulta `reports/source-cleanup.json` en la carpeta del port.
 
-[Instalación](#instalación) · [Controles](#controles) · [Rendimiento](#rendimiento) · [Ayuda](#ayuda) · [Código](src/) · [Licencias](#licencias)
+[Rendimiento](#rendimiento) · [Código](src/) · [Licencias](#licencias)
 
 | Requisito | Detalle |
 |---|---|
@@ -42,7 +51,7 @@ La primera preparación obtiene los componentes oficiales por Internet. Para hac
 
 | Control | Acción |
 |---|---|
-| Cruceta o stick izquierdo | Control de dirección. El adaptador presenta un mando Xbox 360 al juego mediante InControl. |
+| Cruceta o stick izquierdo | Control de dirección. El port presenta un mando Xbox 360 al juego mediante InControl. |
 | Start | Pausa |
 | R3 · pulsar el stick derecho | Mostrar u ocultar los FPS. El contador empieza oculto. |
 | Select + Start | Cancelar la preparación o salir de la partida. Guarda antes de salir. |
@@ -60,11 +69,11 @@ Los parches R2 se comprobaron con recursos de desarrollo. Sigue pendiente valida
 - **Regreso al menú** · Antes de reabrir, guarda `log.txt` y `reports/ports.log` si existen. [Informa del fallo](https://github.com/Riosporteador124/bzzzt-r36s/issues) con modelo, firmware y pasos para reproducirlo. Omite datos personales y archivos comerciales.
 - **Actualización** · Cierra el juego y respalda toda la carpeta `bzzzt/saves/`. Conserva esa carpeta al actualizar.
 
-## Código del adaptador
+## Código del port
 
 [Lanzador](src/Bzzzt.sh) · [Preparador](src/bzzzt/preparar.py) · [Limpieza](src/bzzzt/cleanup_sources.py) · [PortCompat](src/bzzzt/compat/portcompat.sh)
 
-En [src/](src/) se pueden consultar los scripts y una selección de fuentes. Para jugar descarga el ZIP del adaptador en Releases, que incluye los binarios y las bibliotecas.
+En [src/](src/) se pueden consultar los scripts y una selección de fuentes. Para jugar descarga el ZIP del port en Releases, que incluye los binarios y las bibliotecas.
 
 ## Contribuidores
 
