@@ -1,5 +1,5 @@
 <h1 align="center">Bzzzt</h1>
-<p align="center"><strong>Port por Dani · R36S y R36S Max</strong><br>PC · R2 · FPS pendientes</p>
+<p align="center"><strong>Port por Dani · R36S y R36S Max</strong><br>PC · R2</p>
 <p align="center">
   <a href="https://github.com/Riosporteador124/bzzzt-r36s/releases/tag/r36s-2026-12-28"><img src="portada.webp" width="620" alt="Dani · Bzzzt! · R36S Port"></a>
 </p>
